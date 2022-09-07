@@ -77,26 +77,16 @@ it has the following methods:
 ## Class Diagram
 ![Class diagram for swap shop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/SwapShop%20Class%20Diagram%20-%20Page%201.png)
 
-
-
-
-
-## State Description
-
 ## State Diagram
 ![State diagram for swapshop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/SwapShop%20State%20Diagram.png)
 
 # Development View
-
-## Component Description
 
 ## Component Diagram
 
 ![Component diagram for swapshop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/Component%20Diagram%201.png)
 
 #Process View
-
-## Activity description
 
 ## Activity Diagram
 
