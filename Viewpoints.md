@@ -86,15 +86,15 @@ it has the following methods:
 
 ![Component diagram for swapshop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/Component%20Diagram%201.png)
 
-#Process View
+# Process View
 
 ## Activity Diagram
 
-![Activity diagram fro swapshop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/SwapShop%20Activity%20Diagram.png)
+![Activity diagram from swapshop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/SwapShop%20Activity%20Diagram.png)
 
 
 ## Sequence diagram
-![Sequence diagram for swapshop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/SwapShop%20Activity%20Diagram.png)
+![Sequence diagram for swapshop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/SwapShop%20Sequence%20Diagram.png)
 
 # Physical View
 ## Deployment Description
