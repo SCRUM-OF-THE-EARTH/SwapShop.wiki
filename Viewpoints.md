@@ -75,7 +75,7 @@ it has the following methods:
 
 
 ## Class Diagram
-![Class diagram for swap shop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/SwapShop%20Class%20Diagram%20-%20Page%201.png)
+![Class diagram for swap shop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/SwapShop%20Class%20Diagram%20v2.png)
 
 ## State Diagram
 ![State diagram for swapshop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/SwapShop%20State%20Diagram.png)
