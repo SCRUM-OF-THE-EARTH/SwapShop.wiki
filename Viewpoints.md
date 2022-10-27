@@ -117,6 +117,21 @@ it has the following methods:
  - `getTags()` which is used to prepare the list of tags into a list of json objects that can be loaded into a drop down menu
  - `addTag()` which is used to add a Tag to the list of items in the `Tag_list`
 
+### Tag
+
+The `Tag` class is used to create a tag object which can classify the type and category of a trade item in the app
+
+it has 4 attributes:
+ - `name` - the name of the tag (string)
+ - `date_created` - the date the tag was created (string)
+ - `id` - the id of the tag (int)
+ - `exchange` -  a flag to signal if the tag is being used as a descriptive tag or an exchange interest tag
+
+it has the following methods:
+ - `getTagValue()` which gets the details of the tag in json form to be used in a drop down box
+ - `compareTerm()` which compares the name of the tag to a search term. it returns true if the tag name contains the search term and false otherwise
+
+ 
 ## Class Diagram
 ![Class diagram for swap shop](https://github.com/SCRUM-OF-THE-EARTH/SwapShop/blob/main/wiki_images/SwapShop%20Class%20Diagram%20-%20Page%20v3.png)
 
