@@ -133,7 +133,7 @@ it has the following methods:
 
  
 ## Class Diagram
-![Class diagram for swap shop](https://github.com/SCRUM-OF-THE-EARTH/SwapShop/blob/main/wiki_images/SwapShop%20Class%20Diagram%20-%20Page%20v3.png)
+![Class diagram for swap shop](https://github.com/SCRUM-OF-THE-EARTH/SwapShop/blob/main/wiki_images/SwapShop%20Class%20Diagram_v4.png)
 
 ## State Diagram
 ![State diagram for swapshop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/SwapShop%20State%20Diagram.png)
