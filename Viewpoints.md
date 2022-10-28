@@ -141,6 +141,11 @@ it has the following methods:
 # Development View
 
 ## Component Diagram
+ The app has 4 components:
+ - The `user` component which requires the Authentication interface and the Login/Sign up interface.
+ - The `Database` component, responsible for storing and executing the API's for the app and the storage of file for the app needed across users such as profile and trade images. which provides the authentication and Storage interfaces.
+ - The `client device` which is the main platform for the app. It organises and displays the trade items, user accounts, tags and chats for the app. Whcih requires the Login and Browse interface.
+ - The `Feed` component which is responsible for displaying the items from the database to the user on the app. Which provides the Browse interface and requires the storage interface.
 
 ![Component diagram for swapshop](https://raw.githubusercontent.com/SCRUM-OF-THE-EARTH/SwapShop/main/wiki_images/Component%20Diagram%201.png)
 
